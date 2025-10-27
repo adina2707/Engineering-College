@@ -1,0 +1,162 @@
+/* ------------------------------
+   GLOBAL STYLES
+------------------------------ */
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background-color: #f8fafc;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* ------------------------------
+   NAVBAR
+------------------------------ */
+.navbar {
+  background: linear-gradient(90deg, #0d6efd, #5cb6f9);
+}
+
+.navbar-brand {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.nav-link {
+  color: #e8f0f8 !important;
+  transition: color 0.3s ease;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #fff !important;
+  font-weight: 600;
+}
+
+/* ------------------------------
+   HERO SECTIONS
+------------------------------ */
+.hero {
+  background: linear-gradient(180deg, #5cb6f9 0%, #dbe8f7 100%);
+  color: #003366;
+  text-align: center;
+  padding: 100px 20px;
+  border-radius: 0 0 30px 30px;
+}
+
+.hero h1 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* ------------------------------
+   BUTTONS
+------------------------------ */
+.btn-primary {
+  background-color: #0d6efd;
+  border: none;
+  transition: 0.3s;
+}
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+.btn-outline-primary:hover {
+  color: #fff;
+}
+
+/* ------------------------------
+   CARDS
+------------------------------ */
+.card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ------------------------------
+   TABLES
+------------------------------ */
+.table {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* ------------------------------
+   FOOTER
+------------------------------ */
+footer {
+  background-color: #0d6efd;
+  color: #eaf3ff;
+}
+footer a {
+  color: #eaf3ff;
+  margin: 0 8px;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ------------------------------
+   SCROLL TO TOP BUTTON
+------------------------------ */
+#scrollTopBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: none;
+  z-index: 1000;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ------------------------------
+   FORMS
+------------------------------ */
+form .form-control:focus {
+  border-color: #5cb6f9;
+  box-shadow: 0 0 0 0.2rem rgba(92,182,249,0.25);
+}
+
+.is-invalid {
+  border-color: #dc3545 !important;
+}
+
+/* ------------------------------
+   FAQ
+------------------------------ */
+.faq-question {
+  background-color: #e9f4ff;
+  border: 1px solid #cfe4ff;
+}
+.faq-question:hover {
+  background-color: #d7ecff;
+}
+.faq-answer {
+  background-color: #f8fbff;
+  border-left: 3px solid #5cb6f9;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+/* ------------------------------
+   RESPONSIVE
+------------------------------ */
+@media (max-width: 768px) {
+  .hero {
+    padding: 80px 15px;
+  }
+}
+
